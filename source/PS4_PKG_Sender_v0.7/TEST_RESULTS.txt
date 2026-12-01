@@ -1,0 +1,8 @@
+PASS: same-origin HTML
+PASS: 8 MiB + 13 byte transfer; SHA-256 test comparison
+PASS: duplicate protection
+PASS: traversal filename rejection
+PASS: foreign Origin rejection
+PASS: no arbitrary file serving
+PASS: interrupted upload cleanup
+PASS: extension restriction
